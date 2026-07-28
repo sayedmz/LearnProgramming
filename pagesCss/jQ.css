@@ -1,0 +1,99 @@
+.jqIntro {
+  font-size: 16px;
+  line-height: 1.4;
+  color: #363535;
+  background-color: #f7f9f7;
+  padding: 15px 20px;
+  border-left: 4px solid rgb(142, 243, 40);
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.jqSubTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 25px 0 10px;
+  color: #222;
+  border-left: 4px solid rgb(142, 243, 40);
+  padding-left: 10px;
+}
+
+.jqList {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.jqList li {
+  background-color: rgb(219, 240, 199);
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #333;
+  position: relative;
+}
+
+.jqList li::before {
+  content: "✔";
+  color: rgb(135, 240, 29);
+  font-weight: bold;
+  margin-right: 10px;
+}
+.jqTagsTitle {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 30px 0 15px;
+  color: #222;
+  border-left: 4px solid #52ff22;
+  padding-left: 10px;
+}
+
+/* //////////////////////////////////////////// */
+.courseJq {
+  padding: 15px;
+  margin: 20px 0px;
+}
+
+.jqCard {
+  background-color: rgb(185, 246, 124);
+  padding: 15px;
+  margin-bottom: 5px;
+  border-radius: 20px;
+}
+.courseTitle {
+  text-align: center;
+  border-bottom: 2px solid black;
+}
+.jqBtn {
+  background-color: white;
+  color: rgb(255, 0, 0);
+  border-radius: 20px;
+  border: transparent;
+  width: 60px;
+  cursor: pointer;
+  height: 30px;
+  transition: 1s;
+}
+.jqBtn:hover {
+  background-color: rgb(255, 0, 0);
+  color: white;
+}
+.active {
+  background-color: blue;
+  font-size: x-large;
+  font-weight: 900;
+  border-bottom: 2px solid black;
+}
+
+/* ////////////////////////////////// */
+.jqMove {
+  position: relative;
+}
+.jqBox21 {
+  width: 100px;
+  height: 100px;
+  background: #c0392b;
+  color: #fff;
+  border-radius: 12px;
+}

@@ -1,0 +1,147 @@
+.dashPage {
+  width: 100%;
+  padding: 20px;
+}
+
+.dashHeader {
+  background: #f5f7fa;
+  border-left: 4px solid #ff5722;
+  border-radius: 10px;
+  padding: 16px 19px;
+  margin-bottom: 18px;
+}
+
+.dashTitle {
+  margin: 8px;
+  font-size: 26px;
+  color: #222;
+}
+
+.dashIntro {
+  margin: 0;
+  color: #333;
+  line-height: 1.7;
+  font-size: 15.5px;
+}
+
+.dashSectionTitle {
+  margin: 24px 0 12px;
+  font-size: 20px;
+  color: #222;
+  border-left: 4px solid #ff5722;
+  padding-left: 10px;
+}
+
+.dashCards {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.dashCard {
+  flex: 1 1 220px;
+  background: #ffffff;
+  border: 1px solid #e6e8ee;
+  border-radius: 12px;
+  padding: 14px 14px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.dashCard h3 {
+  margin: 8px;
+  font-size: 16px;
+  color: #222;
+}
+
+.dashCard p {
+  margin: 0;
+  color: #444;
+  line-height: 1.6;
+  font-size: 14.5px;
+}
+
+.dashBoxes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.dashBox {
+  flex: 1 1 280px;
+  background: #ffffff;
+  border: 1px solid #e6e8ee;
+  border-radius: 12px;
+  padding: 14px 14px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.dashList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dashList li {
+  background: #f5f7fa;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: #333;
+  font-size: 14.5px;
+}
+
+.dashList li::before {
+  content: "✔";
+  color: #ff5722;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.priceCards {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.priceCard {
+  flex: 1 1 220px;
+  background: #ffffff;
+  border: 1px solid #e6e8ee;
+  border-radius: 12px;
+  padding: 14px 14px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.priceCard h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: #222;
+}
+
+.priceValue {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ff5722;
+  margin: 0 0 6px;
+}
+
+.priceCard span {
+  display: block;
+  color: #444;
+  line-height: 1.6;
+  font-size: 14.5px;
+}
+
+.dashText {
+  margin: 0;
+  color: #333;
+  line-height: 1.7;
+  font-size: 15.5px;
+  background: #f5f7fa;
+  border-left: 6px solid #ff5722;
+  border-radius: 10px;
+  padding: 14px 16px;
+}

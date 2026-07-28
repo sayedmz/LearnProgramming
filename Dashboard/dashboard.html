@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="../css/dashboard.css" />
+    <link rel="stylesheet" href="../pagesCss/css.css" />
+    <link rel="stylesheet" href="../pagesCss/html.css" />
+    <link rel="stylesheet" href="../pagesCss/js.css" />
+    <link rel="stylesheet" href="../pagesCss/jQ.css" />
+    <link rel="stylesheet" href="../pagesCss/h.css" />
+    <link rel="stylesheet" href="../pagesCss/dark.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <header>
+          <div class="logo">
+            <span class="l-mark"
+              ><img src="../icon1/icons8-programmer-64.png" alt="" width="20px"
+            /></span>
+            <span class="l-text"><span>LEARM</span>Prog</span>
+          </div>
+          <button id="darkModeBtn" class="darkbtn" title="Dark Mode">🌙</button>
+        </header>
+      </nav>
+      <div class="asidecontent">
+        <aside class="sidebar">
+          <ul>
+            <li>
+              <button
+                onclick="
+                  loadPage('dash.html');
+                  gotoPage(this);
+                "
+              >
+                <i class="ai-dashboard"></i>
+                <p>Overview</p>
+              </button>
+            </li>
+            <li>
+              <button onclick="openSubmenu(this)">
+                <i class="ai-cart"></i>
+                <p>courses</p>
+                <i class="ai-chevron-down-small"></i>
+              </button>
+              <ul class="sub-menu">
+                <li>
+                  <button type="button" onclick="loadPage('courseHtml.html')">
+                    html
+                  </button>
+                </li>
+                <li>
+                  <button type="button" onclick="loadPage('courseCss.html')">
+                    css
+                  </button>
+                </li>
+                <li>
+                  <button type="button" onclick="loadPage('courseJs.html')">
+                    js
+                  </button>
+                </li>
+                <li>
+                  <button type="button" onclick="loadPage('cousesjq.html')">
+                    JQuery
+                  </button>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <button onclick="openSubmenu(this)">
+                <i class="ai-folder-add"></i>
+                <p>Create</p>
+                <i class="ai-chevron-down-small"></i>
+              </button>
+              <ul class="sub-menu">
+                <li>
+                  <button type="button">NEW COURSES</button>
+                </li>
+                <li>
+                  <button type="button">NEW USERS</button>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <button
+                onclick="
+                  openSubmenu(this);
+                  loadPage('aa.aa');
+                "
+              >
+                <i class="ai-gear"></i>
+                <p>Account</p>
+                <i class="ai-chevron-down-small"></i>
+              </button>
+              <ul class="sub-menu">
+                <li>
+                  <button type="button">Profile</button>
+                </li>
+                <li>
+                  <button type="button">buy the courses</button>
+                </li>
+                <li>
+                  <button type="button">Theme</button>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <button onclick="gotoPage(this)">
+                <i class="ai-bell"></i>
+                <p>Notifications</p>
+              </button>
+            </li>
+            <li>
+              <button onclick="gotoPage(this)">
+                <i class="ai-triangle-right"></i>
+                <p>Doctors</p>
+              </button>
+            </li>
+            <li>
+              <button onclick="gotoPage(this)">
+                <i class="ai-gear"></i>
+                <p>Settings</p>
+              </button>
+            </li>
+            <li class="logout">
+              <a href="../home.html"> logout </a>
+            </li>
+          </ul>
+        </aside>
+        <div class="content" id="content">
+          <h2>Welcome users</h2>
+          <p></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/akar-icons-fonts"></script>
+    <script src="../js/sidbar.js"></script>
+    <script src="../PagesJs/js.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../PagesJs/jQ.js"></script>
+  </body>
+</html>

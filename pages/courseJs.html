@@ -1,0 +1,406 @@
+<section class="courseJs">
+  <!-- js -->
+  <div>
+    <h1 class="coursestype">JavaScript + DOM + Regex</h1>
+    <p class="jsIntro">
+      JavaScript is a powerful programming language used to add interactivity
+      and logic to web pages. It allows developers to respond to user actions
+      such as clicks, inputs, and form submissions. Through the DOM (Document
+      Object Model), JavaScript can access and modify HTML elements dynamically.
+      Regular Expressions (Regex) are used in JavaScript to validate user input
+      such as emails and passwords. Together, JavaScript, DOM, and Regex make
+      websites dynamic, interactive, and secure.
+    </p>
+    <h3 class="jsSubTitle">JavaScript Best Practices</h3>
+    <ul class="jsList">
+      <li>Separate JavaScript logic from HTML structure</li>
+      <li>Use the DOM to update content dynamically</li>
+      <li>Validate user input using Regular Expressions</li>
+      <li>Write clean and readable code</li>
+      <li>Use meaningful variable and function names</li>
+    </ul>
+
+    <!-- js1 -->
+    <h2 class="courseJsTitle">Course JS</h2>
+    <div class="jsCard js1">
+      <h4 class="jsTitle">JS1// prompt + alert</h4>
+      <p class="jsInfo">Ask user name using prompt(), then show alert().</p>
+      <pre class="jsCode">
+const name = prompt("Enter your name:");
+alert(`Hello, ${name}`);</pre
+      >
+      <button class="jsBtn" id="js1Btn">Run</button>
+    </div>
+    <!-- js2 -->
+    <div class="jsCard js2">
+      <h4 class="jsTitle">JS2// Number() conversion</h4>
+      <p class="jsInfo">Convert input string to number and add 1.</p>
+      <pre class="jsCode">
+const s = prompt("Enter a number:");
+const n = Number(s);
+alert(n + 1);</pre
+      >
+      <button class="jsBtn" id="js2Btn">Run</button>
+    </div>
+    <!-- js3 -->
+    <div class="jsCard js3">
+      <h4 class="jsTitle">JS3// if / else (positive / not)</h4>
+      <p class="jsInfo">Check number using if/else.</p>
+      <pre class="jsCode">
+const n = Number(prompt("Enter a number:"));
+if (n &gt; 0) alert("Positive");
+else alert("Negative or zero");</pre
+      >
+      <button class="jsBtn" id="js3Btn">Run</button>
+    </div>
+    <!-- js4 -->
+    <div class="jsCard js4">
+      <h4 class="jsTitle">JS4// switch (color)</h4>
+      <p class="jsInfo">Switch example (1/2/3/4).</p>
+      <pre class="jsCode">
+const num = prompt("enter un numb?");
+switch (num) {
+  case "1": alert("red"); break;
+  case "2": alert("yellow"); break;
+  case "3": alert("blue"); break;
+  case "4": alert("gray"); break;
+  default: alert("Unknown");
+}</pre
+      >
+      <button class="jsBtn" id="js4Btn">Run</button>
+    </div>
+    <!-- js5 -->
+    <div class="jsCard js5">
+      <h4 class="jsTitle">JS5// while loop (1..5)</h4>
+      <p class="jsInfo">Print numbers with while loop.</p>
+      <pre class="jsCode">
+let i = 1, fin = "";
+while (i &lt;= 7) { fin += i + "\n"; i++; }</pre
+      >
+      <button class="jsBtn" id="js5Btn">Run</button>
+      <pre class="jsfin5" id="js5fin"></pre>
+    </div>
+    <!-- js6 -->
+    <div class="jsCard js6">
+      <h4 class="jsTitle">JS6// for loop (1..5)</h4>
+      <p class="jsInfo">Print numbers with for loop.</p>
+      <pre class="jsCode">
+let fin = "";
+for (let i = 1; i &lt;= 5; i++) fin += i + "\n";</pre
+      >
+      <button class="jsBtn" id="js6Btn">Run</button>
+      <pre class="jsfin6" id="js6fin"></pre>
+    </div>
+    <!-- js7 -->
+    <div class="jsCard js7">
+      <h4 class="jsTitle">JS7// Array length + access</h4>
+      <p class="jsInfo">Create array, read length and first element.</p>
+      <pre class="jsCode">
+const films = ["luffi", "zoro", "nami"];
+alert(films.length);
+alert(films[0]);</pre
+      >
+      <button class="jsBtn" id="js7Btn">Run</button>
+      <p class="jsText" id="js7Out"></p>
+    </div>
+    <!-- js8 -->
+    <div class="jsCard js8">
+      <h4 class="jsTitle">JS8// push() + pop()</h4>
+      <p class="jsInfo">Add last element then remove last element.</p>
+      <pre class="jsCode">
+const arr = ["HTML", "CSS"];
+add js
+arr.push("JS");
+add jqery
+arr.push("jqery");
+delete jqery
+arr.pop();</pre
+      >
+      <button class="jsBtn" id="js8Btn">Run</button>
+      <p class="jsText" id="js8P1"></p>
+      <p class="jsText" id="js8P2"></p>
+    </div>
+    <!-- js9 -->
+    <div class="jsCard js9">
+      <h4 class="jsTitle">
+        JS9// String search (indexOf / startsWith / endsWith)
+      </h4>
+      <p class="jsInfo">Search a word inside a string.</p>
+      <pre class="jsCode">
+const s = prompt("Enter text:");
+const w = prompt("Search word:");
+console.log(s.indexOf(w));
+console.log(s.startsWith(w));
+console.log(s.endsWith(w));</pre
+      >
+      <button class="jsBtn" id="js9Btn">Run</button>
+      <pre class="js9pre" id="js9P"></pre>
+    </div>
+    <!-- js10 -->
+    <div class="jsCard js10">
+      <h4 class="jsTitle">JS10// Math.random()</h4>
+      <p class="jsInfo">
+        Generate random number using Math.floor + Math.random.
+      </p>
+      <pre class="jsCode">
+const num = Math.floor(Math.random()*10) ;
+alert(num);</pre
+      >
+      <button class="jsBtn" id="js10Btn">Run</button>
+      <p class="jsText" id="js10p"></p>
+    </div>
+  </div>
+
+  <!-- dommmm -->
+  <div>
+    <h3 class="coursesDom">courses Dom</h3>
+    <!-- dom1 -->
+    <div class="domCard dom1">
+      <h4 class="domTitle">DOM1// getElementsByTagName()</h4>
+      <p class="domInfo">Select all &lt;p&gt; and show length.</p>
+      <pre class="domCode">
+const pList = document.getElementsByTagName("p");
+console.log(pList.length);</pre
+      >
+      <button class="domBtn" id="dom1Btn">Run</button>
+      <p class="domText" id="dom1Op"></p>
+    </div>
+    <!-- dommm2 -->
+    <div class="domCard dom2">
+      <h4 class="domTitle">DOM2/// getElementsByClassName()</h4>
+      <p class="domInfo">Count elements by class name.</p>
+      <pre class="domCode">
+const elts = document.getElementsByClassName("demoClass");
+console.log(elts.length);</pre
+      >
+      <button class="domBtn" id="dom2Btn">Run</button>
+      <p class="domText" id="dom2p"></p>
+      <div class="domRow">
+        <span class="demoClass">One</span>
+        <span class="demoClass">Two</span>
+        <span class="demoClass">three</span>
+        <span class="demoClass">four</span>
+      </div>
+    </div>
+    <!-- dommm3 -->
+
+    <div class="domCard dom3">
+      <h4 class="domTitle">DOM3// getElementById() + textContent</h4>
+      <p class="domInfo">Update textContent of an element.</p>
+      <pre class="domCode">
+document.getElementById("dom3Text").textContent = "Changed";</pre
+      >
+      <button class="domBtn" id="dom3Btn">Run</button>
+      <p class="domText" id="dom3Text">Mouhammad zakaria</p>
+    </div>
+    <!-- domm4 -->
+    <div class="domCard dom4">
+      <h4 class="domTitle">DOM4// querySelectorAll()</h4>
+      <p class="domInfo">Select using CSS selector and count.</p>
+      <pre class="domCode">
+const n = document.querySelectorAll(".dom4Item").length;</pre
+      >
+      <button class="domBtn" id="dom4Btn">Run</button>
+      <p class="domText" id="dom4Out"></p>
+      <div class="domRow">
+        <span class="dom4Item">Ahmad</span><br />
+        <span class="dom4Item">mohammmad</span><br />
+        <span class="dom4Item">hala</span><br />
+      </div>
+    </div>
+    <!-- doom5 -->
+    <div class="domCard dom5">
+      <h4 class="domTitle">DOM5 innerHTML append</h4>
+      <p class="domInfo">Append new list item using innerHTML.</p>
+      <pre class="domCode">
+document.getElementById("dom5List").innerHTML += "&lt;li&gt;newCaractere&lt;/li&gt;";</pre
+      >
+      <button class="domBtn" id="dom5Btn">Run</button>
+      <ul class="domList" id="dom5List">
+        <li>A</li>
+        <li>B</li>
+      </ul>
+    </div>
+    <!-- dom6 -->
+    <div class="domCard dom6">
+      <h4 class="domTitle">DOM6// classList add/remove/replace</h4>
+      <p class="domInfo">Toggle a class using classList.</p>
+      <pre class="domCode">
+document.getElementById("dom6Box").classList.toggle("domActive");</pre
+      >
+      <button class="domBtn" id="dom6Btn">Run</button>
+      <div class="domBox" id="dom6Box">Box</div>
+    </div>
+    <!-- om7 -->
+    <div class="domCard dom7">
+      <h4 class="domTitle">DOM7// createElement + appendChild</h4>
+      <p class="domInfo">Create &lt;li&gt; and append to list.</p>
+      <pre class="domCode">
+const li = document.createElement("li");
+counte = 0
+li.id = "lang" + counte; // id differents
+counte += 1
+ li.textContent = prompt("enter un langauge");
+document.getElementById("dom7List").appendChild(li);</pre
+      >
+      <button class="domBtn" id="dom7Btn">Run</button>
+      <ul class="domList" id="dom7List"></ul>
+    </div>
+    <!-- domm8 -->
+    <div class="domCard dom8">
+      <h4 class="domTitle">DOM8 insertBefore()</h4>
+      <p class="domInfo">Insert new item before existing one.</p>
+      <pre class="domCode">list.insertBefore(newLi, oldLi);</pre>
+      <button class="domBtn" id="dom8Btn">Run</button>
+      <ul class="domList" id="dom8List">
+        <li id="dom8Second">Second</li>
+      </ul>
+    </div>
+    <!-- doom9 -->
+
+    <div class="domCard dom9">
+      <h4 class="domTitle">DOM9// replaceChild()</h4>
+      <p class="domInfo">Replace an existing node with a new node.</p>
+      <pre class="domCode">list.replaceChild(newLi, oldLi);</pre>
+      <button class="domBtn" id="dom9Btn">Run</button>
+      <ul class="domList" id="dom9List">
+        <li id="dom9Old">Old</li>
+      </ul>
+    </div>
+    <!-- dom10 -->
+    <div class="domCard dom10">
+      <h4 class="domTitle">DOM10// removeChild()</h4>
+      <p class="domInfo">Remove a node from the DOM.</p>
+      <pre class="domCode">list.removeChild(item);</pre>
+      <button class="domBtn" id="dom10Btn">Run</button>
+      <ul class="domList" id="dom10List">
+        <li id="dom10Kill">Remove me</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- regexx  -->
+  <div>
+    <h3 class="cousesRgx">Regular Expressions</h3>
+    <!-- rg1 -->
+    <div class="regexCard regex1">
+      <h4 class="regexTitle">REGEX1// /@/ test</h4>
+      <p class="regexInfo">Check if string contains @ using test().</p>
+      <pre class="regexCode">
+var regex = /@/;
+regex.test("text");</pre
+      >
+      <input class="regexInput" id="regex1Inp" placeholder="Type text" />
+      <button class="regexBtn" id="regex1Btn">Test</button>
+      <p class="rgx" id="rgx1"></p>
+    </div>
+    <!-- re2 -->
+    <div class="regexCard regex2">
+      <h4 class="regexTitle">REGEX2// /abc/ contains</h4>
+      <p class="regexInfo">Check if string contains 'abc'.</p>
+      <pre class="regexCode">
+var r = /abc/;
+r.test("123abc");</pre
+      >
+      <input class="regexInput" id="regex2Inp" placeholder="Type text" />
+      <button class="regexBtn" id="regex2Btn">Test</button>
+      <p class="rgx" id="rgx2"></p>
+    </div>
+    <!-- rg3 -->
+    <div class="regexCard regex3">
+      <h4 class="regexTitle">REGEX3// /[abc]/ any of a,b,c</h4>
+      <p class="regexInfo">Match a or b or c using character set.</p>
+      <pre class="regexCode">
+var r = /[abc]/;
+r.test("zzz");</pre
+      >
+      <input class="regexInput" id="regex3Inp" placeholder="Type text" />
+      <button class="regexBtn" id="regex3Btn">Test</button>
+      <p class="rgx" id="rgx3"></p>
+    </div>
+    <!-- rg4 -->
+    <div class="regexCard regex4">
+      <h4 class="regexTitle">REGEX4// /[a-z]/ lowercase</h4>
+      <p class="regexInfo">Check if there is any lowercase letter.</p>
+      <pre class="regexCode">
+var r = /[a-z]/;
+r.test("ABC");</pre
+      >
+      <input class="regexInput" id="regex4Inp" placeholder="Type text" />
+      <button class="regexBtn" id="regex4Btn">Test</button>
+      <p class="rgx" id="rgx4"></p>
+    </div>
+    <!-- rg5 -->
+    <div class="regexCard regex5">
+      <h4 class="regexTitle">REGEX5// /\d/ contains digit</h4>
+      <p class="regexInfo">Check if string contains a digit.</p>
+      <pre class="regexCode">
+var r = /\d/;
+r.test("ab4");</pre
+      >
+      <input class="regexInput" id="regex5Inp" placeholder="Type text" />
+      <button class="regexBtn" id="regex5Btn">Test</button>
+      <p class="rgx" id="rgx5"></p>
+    </div>
+    <!-- rg6 -->
+    <div class="regexCard regex6">
+      <h4 class="regexTitle">REGEX6// /a.c/ one char between</h4>
+      <p class="regexInfo">Match a + any char + c.</p>
+      <pre class="regexCode">
+var r = /a.c/;
+r.test("abc");</pre
+      >
+      <input class="regexInput" id="regex6Inp" placeholder="Type text" />
+      <button class="regexBtn" id="regex6Btn">Test</button>
+      <p class="rgx" id="rgx6"></p>
+    </div>
+    <!-- rg7 -->
+    <div class="regexCard regex7">
+      <h4 class="regexTitle">REGEX7// /a\−c/ literal a-c</h4>
+      <p class="regexInfo">Match the literal string "a-c".</p>
+      <pre class="regexCode">
+var r = /a\-c/;
+r.test("a-c");</pre
+      >
+      <input class="regexInput" id="regex7Inp" placeholder="Type text" />
+      <button class="regexBtn" id="regex7Btn">Test</button>
+      <p class="rgx" id="rgx7"></p>
+    </div>
+    <!-- rg8 -->
+    <div class="regexCard regex8">
+      <h4 class="regexTitle">REGEX8// /a.+c/ one or more</h4>
+      <p class="regexInfo">Match a + one or more chars + c.</p>
+      <pre class="regexCode">
+var r = /a.+c/;
+r.test("ac");</pre
+      >
+      <input class="regexInput" id="regex8Inp" placeholder="Type text" />
+      <button class="regexBtn" id="regex8Btn">Test</button>
+      <p class="rgx" id="rgx8"></p>
+    </div>
+    <!-- rg9 -->
+    <div class="regexCard regex9">
+      <h4 class="regexTitle">REGEX9// /a.*c/ zero or more</h4>
+      <p class="regexInfo">Match a + zero or more chars + c.</p>
+      <pre class="regexCode">
+var r = /a.*c/;
+r.test("ac");</pre
+      >
+      <input class="regexInput" id="regex9Inp" placeholder="Type text" />
+      <button class="regexBtn" id="regex9Btn">Test</button>
+      <p class="rgx" id="rgx9"></p>
+    </div>
+    <!-- rg10 -->
+    <div class="regexCard regex10">
+      <h4 class="regexTitle">REGEX10// Email check /. +@.+\..+/</h4>
+      <p class="regexInfo">Basic email format check using test().</p>
+      <pre class="regexCode">
+var r = /.+@.+\..+/;
+r.test("a@b.com");</pre
+      >
+      <input class="regexInput" id="regex10Inp" placeholder="Type email" />
+      <button class="regexBtn" id="regex10Btn">Test</button>
+      <p class="rgx" id="rgx10"></p>
+    </div>
+  </div>
+</section>

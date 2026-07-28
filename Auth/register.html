@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="../css/register.css" />
+  </head>
+
+  <body>
+    <table>
+      <tr class="head">
+        <td colspan="3" id="Title">
+          <span class="title">C</span><span class="title">r</span
+          ><span class="title">e</span><span class="title">a</span
+          ><span class="title">t</span><span class="title">e</span>
+          <span>&nbsp;</span>
+          <span class="title">Y</span><span class="title">o</span
+          ><span class="title">u</span><span class="title">r</span>
+          <span>&nbsp;</span>
+          <span class="title">A</span><span class="title">c</span
+          ><span class="title">c</span><span class="title">o</span
+          ><span class="title">u</span><span class="title">n</span
+          ><span class="title">t</span>
+        </td>
+      </tr>
+
+      <tr>
+        <td rowspan="10"><img src="/Image/images.png" alt="img" /></td>
+        <td>your name:</td>
+        <td><input id="regName" type="text" /></td>
+      </tr>
+
+      <tr>
+        <td>email:</td>
+        <td><input id="regEmail" type="email" /></td>
+      </tr>
+
+      <tr>
+        <td>Password:</td>
+        <td><input id="regPass" type="password" /></td>
+      </tr>
+
+      <tr>
+        <td>geneder:</td>
+        <td>
+          <select id="regGender" name="geneder">
+            <option value="">choose...</option>
+            <option value="man">man</option>
+            <option value="woman">woman</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td>date of birth:</td>
+        <td><input id="regDob" type="date" /></td>
+      </tr>
+
+      <tr>
+        <td>your photo:</td>
+        <td><input id="regPhoto" type="file" /></td>
+      </tr>
+
+      <tr>
+        <td>about me:</td>
+        <td><textarea id="regAbout" rows="3" cols="32"></textarea></td>
+      </tr>
+
+      <tr>
+        <td>country:</td>
+        <td>
+          <select id="regCountry">
+            <option value="">choose...</option>
+            <option value="lebanon">lebanon</option>
+            <option value="Canada">Canada</option>
+            <option value="Germany">Germany</option>
+            <option value="France">France</option>
+            <option value="Italy">Italy</option>
+            <option value="Japan">Japan</option>
+            <option value="Brazil">Brazil</option>
+            <option value="Australia">Australia</option>
+            <option value="United State">United State</option>
+            <option value="Egypt">Egypt</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td colspan="2">
+          <input id="btnRegister" type="button" value="register" />
+        </td>
+      </tr>
+
+      <tr>
+        <td colspan="2">
+          <button id="goLogin" class="linkBtn" type="button">
+            Go to Login
+          </button>
+        </td>
+      </tr>
+
+      <tr>
+        <td colspan="3" id="regMsg" class="msg"></td>
+      </tr>
+
+      <tr class="foot">
+        <td colspan="3">📸❤️‍🔥💾 Welcome back — Register to continue 💌🖼️🕰️</td>
+      </tr>
+    </table>
+
+    <script src="../js/register.js"></script>
+  </body>
+</html>

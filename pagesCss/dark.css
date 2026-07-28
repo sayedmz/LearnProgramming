@@ -1,0 +1,208 @@
+/*  Dark Mode Styles js html css jqery */
+.container nav header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.darkbtn {
+  background: transparent;
+  border: 0;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.darkbtn:hover {
+  transform: scale(1.2);
+}
+
+.dark-mode nav {
+  background: rgba(20, 20, 20, 0.95);
+  box-shadow: none;
+}
+
+.dark-mode .sidebar {
+  background: #1e1e1e;
+  box-shadow: none;
+}
+
+.dark-mode .sidebar button {
+  color: #e0e0e0;
+}
+
+.dark-mode .sidebar button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.dark-mode .sidebar button.active {
+  background: #333;
+}
+
+.dark-mode .content {
+  background: #1a1a1a;
+  color: #0f0;
+}
+.dark-mode .coursestype {
+  color: #f1f1f1;
+}
+.dark-mode #content .jsCard,
+.dark-mode #content .domCard,
+.dark-mode #content .regexCard {
+  background: #222;
+  border-color: #333;
+  color: #f1f1f1;
+}
+
+.dark-mode .jsCard,
+.dark-mode .domCard,
+.dark-mode .regexCard,
+.dark-mode .jqCard {
+  background: #222;
+  border-color: #333;
+}
+
+.dark-mode pre {
+  background: #111;
+  color: #0f0;
+}
+/* mode dark html */
+.dark-mode .htmlSubTitle {
+  color: #f1f1f1;
+  border-left-color: #ff9800;
+}
+
+.dark-mode .htmlList li {
+  background-color: #222;
+  color: #ddd;
+}
+.dark-mode .tit1 {
+  background-color: #222;
+  color: #ddd;
+}
+.dark-mode .htmlIntro {
+  background-color: #222;
+  color: #ddd;
+}
+/* mode css */
+.dark-mode .cssIntro {
+  background-color: #1e1e1e;
+  color: #ddd;
+  border-left-color: #64b5f6;
+}
+
+.dark-mode .cssSubTitle {
+  color: #f1f1f1;
+  border-left-color: #64b5f6;
+}
+
+.dark-mode .cssList li {
+  background-color: #222;
+  color: #ddd;
+}
+
+.dark-mode .cssList li::before {
+  color: #64b5f6;
+}
+.dark-mode .cssTagsTitle {
+  color: #f1f1f1;
+  border-left-color: #64b5f6;
+}
+/* drak js */
+.dark-mode .jsIntro {
+  background-color: #1e1e1e;
+  color: #ddd;
+  border-left-color: #81c784;
+}
+
+.dark-mode .jsSubTitle {
+  color: #f1f1f1;
+  border-left-color: #81c784;
+}
+
+.dark-mode .jsList li {
+  background-color: #222;
+  color: #ddd;
+}
+
+.dark-mode .jsList li::before {
+  color: #81c784;
+}
+/* mode dark jq */
+.dark-mode .jqIntro {
+  background-color: #1e1e1e;
+  color: #ddd;
+  border-left-color: #52ff22;
+}
+
+.dark-mode .jqSubTitle {
+  color: #f1f1f1;
+  border-left-color: #52ff22;
+}
+
+.dark-mode .jqList li {
+  background-color: #222;
+  color: #ddd;
+}
+
+.dark-mode .jqList li::before {
+  color: #52ff22;
+}
+.dark-mode .jqTagsTitle {
+  color: #f1f1f1;
+  border-left-color: #81c784;
+}
+/* overwiew */
+
+.dark-mode .dashHeader {
+  background: #1e1e1e;
+  border-left-color: #ff9800;
+}
+
+.dark-mode .dashTitle,
+.dark-mode .dashSectionTitle {
+  color: #f1f1f1;
+}
+
+.dark-mode .dashIntro,
+.dark-mode .dashText {
+  color: #ddd;
+}
+
+.dark-mode .dashCard,
+.dark-mode .dashBox,
+.dark-mode .priceCard {
+  background: #222;
+  border-color: #333;
+  box-shadow: none;
+}
+
+.dark-mode .dashCard h3,
+.dark-mode .dashBox h3,
+.dark-mode .priceCard h4 {
+  color: #f1f1f1;
+}
+
+.dark-mode .dashCard p,
+.dark-mode .priceCard span {
+  color: #ddd;
+}
+
+.dark-mode .dashList li {
+  background: #1e1e1e;
+  color: #ddd;
+}
+
+.dark-mode .dashList li::before {
+  color: #ff9800;
+}
+
+.dark-mode .dashText {
+  background: #1e1e1e;
+  border-left-color: #ff9800;
+}
+
+.dark-mode .priceValue {
+  color: #ff9800;
+}

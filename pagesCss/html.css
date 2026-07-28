@@ -1,0 +1,132 @@
+.html-table {
+  width: 95%;
+  border-collapse: collapse;
+  background-color: transparent;
+  border-radius: 12px;
+
+  margin: auto;
+  border-radius: 20px;
+}
+.tit {
+  text-align: center;
+  color: #ffffff;
+}
+.html-head .html-row {
+  font-weight: bolder;
+  background-color: #f87171;
+}
+.html-row {
+  border-bottom: 2px solid #ddd;
+  border-left: 2px solid #0c0101;
+  border-right: 2px solid #0c0101;
+  border-top: 2px solid #ddd;
+  animation: borderr 2s alternate infinite;
+}
+
+@keyframes borderr {
+  0% {
+    border-bottom: 2px solid #cf0505;
+  }
+  15% {
+    border-bottom: 2px solid #c0c1be;
+  }
+  35% {
+    border-bottom: 2px solid #f9b8b8;
+  }
+  60% {
+    border-bottom: 2px solid #f87070;
+  }
+  85% {
+    border-bottom: 2px solid #fb4545;
+  }
+  100% {
+    border-bottom: 2px solid #ff6d6dc6;
+    border-bottom: 2px solid #cd4b4b;
+  }
+}
+
+.html1,
+.html2,
+.html3,
+.html4 {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.html2 {
+  font-weight: bold;
+  color: #ffffff;
+}
+.html4 {
+  color: #ffffff;
+  font-size: large;
+}
+.html-body .html-row:hover {
+  background-color: #eea3a3;
+  transform: scale(1.01);
+  transition: 1s;
+}
+/* html parag */
+.htmlIntro {
+  width: 95%;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+  background-color: #f5f7fa;
+  border-left: 5px solid #ff5722;
+  border-radius: 8px;
+  margin: 10px auto;
+}
+.tit1 {
+  text-align: left;
+  color: #222;
+  margin: 25px;
+  font-size: 24px;
+  font-weight: 700;
+  border-left: 4px solid #ff5722;
+  padding-left: 10px;
+}
+
+/* html list */
+
+.htmlSubTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 25px;
+  color: #222;
+  border-left: 4px solid #ff5722;
+  padding-left: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.htmlList {
+  list-style: none;
+  padding-left: 0;
+  margin: 25px;
+}
+
+.htmlList li {
+  background-color: #f5f7fa;
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #333;
+  position: relative;
+}
+
+.htmlList li::before {
+  content: "✔";
+  color: #ff5722;
+  font-weight: bold;
+  margin-right: 10px;
+}
+.htmlTagsTitle {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 25px;
+  color: #222;
+  border-left: 4px solid #ff5722;
+  padding-left: 10px;
+}

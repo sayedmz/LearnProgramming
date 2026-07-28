@@ -1,0 +1,278 @@
+<section class="courseJq">
+  <h2 class="courseTitle">Course jQuery</h2>
+  <p class="jqIntro">
+    jQuery is a fast and lightweight JavaScript library that simplifies working
+    with JavaScript. It makes tasks such as DOM manipulation, event handling,
+    and animations easier and shorter to write. jQuery allows developers to
+    select HTML elements using simple selectors and apply actions to them. It
+    also helps handle browser compatibility issues automatically. With jQuery,
+    developers can build interactive web pages with less code and better
+    readability.
+  </p>
+  <h3 class="jqSubTitle">jQuery Best Practices</h3>
+  <ul class="jqList">
+    <li>Use jQuery selectors efficiently</li>
+    <li>Wait for the document to be ready before running code</li>
+    <li>Avoid mixing jQuery and plain JavaScript unnecessarily</li>
+    <li>Use jQuery methods for animations and effects</li>
+    <li>Keep jQuery code clean and well organized</li>
+  </ul>
+  <h3 class="jqTagsTitle">Common jQuery Methods</h3>
+
+  <!-- jq1 -->
+  <div class="jqCard jq1">
+    <h4>jq1// text()</h4>
+    <p class="jqInfo">Get / set text content.</p>
+    <pre class="jqCode">$("#jq1p").text("Hello mohammad");</pre>
+    <button class="jqBtn" id="jq1Btn">Run</button>
+    <p class="jQpp" id="jq1p">
+      .text() reads or changes the text inside an element.
+    </p>
+  </div>
+
+  <!-- jq2 -->
+  <div class="jqCard jq2">
+    <h4>jq2// html()</h4>
+    <p class="jqInfo">Insert HTML content.</p>
+    <pre class="jqCode">$("#jq2Out").html("&lt;b&gt;Mouhamad&lt;/b&gt;");</pre>
+    <button class="jqBtn" id="jq2Btn">Run</button>
+    <p class="jQpp" id="jq2p">
+      .html() reads or changes the HTML inside an element.
+    </p>
+  </div>
+
+  <!-- jq3 -->
+  <div class="jqCard jq3">
+    <h4>jq3// val()</h4>
+    <p class="jqInfo">Read input value.</p>
+    <pre class="jqCode">$("#jq3Out").text($("#jq3Inp").val());</pre>
+    <input id="jq3Inp" placeholder="Type here" />
+    <button class="jqBtn" id="jq3Btn">Run</button>
+    <p class="jQpp" id="jq3p">
+      .val() reads or changes the value of form elements.
+    </p>
+  </div>
+
+  <!-- jq4 -->
+  <div class="jqCard jq4">
+    <h4>jq4// css()</h4>
+    <p class="jqInfo">Change CSS properties.</p>
+    <pre class="jqCode">$("#jq4Box").css("background","red");</pre>
+    <button class="jqBtn" id="jq4Btn">Run</button>
+    <div class="jqBox" id="jq4Box">
+      .css() reads or changes an element’s CSS.
+    </div>
+  </div>
+
+  <!-- jq5 -->
+  <div class="jqCard jq5">
+    <h4>jq5// addClass()</h4>
+    <pre class="jqCode">$("#jq5Box").addClass("active");</pre>
+    <button class="jqBtn" id="jq5Btn">Run</button>
+    <div class="jqBox" id="jq5Box">addClass() adds a class to an element.</div>
+  </div>
+
+  <!-- jq6 -->
+  <div class="jqCard jq6">
+    <h4>jq6// removeClass()</h4>
+    <pre class="jqCode">$("#jq6Box").removeClass("active");</pre>
+    <button class="jqBtn" id="jq6Btn">Run</button>
+    <div class="jqBox active" id="jq6Box">
+      removeClass() deletes a class from an element.
+    </div>
+  </div>
+
+  <!-- jq7 -->
+  <div class="jqCard jq7">
+    <h4>jq7// toggleClass()</h4>
+    <pre class="jqCode">$("#jq7Box").toggleClass("active");</pre>
+    <button class="jqBtn" id="jq7Btn">Run</button>
+    <div class="jqBox" id="jq7Box">
+      toggleClass() switches a class on and off.
+    </div>
+  </div>
+
+  <!-- jq8 -->
+  <div class="jqCard jq8">
+    <h4>jq8// hasClass()</h4>
+    <pre class="jqCode">$("#jq8Box").hasClass("active");</pre>
+    <button class="jqBtn" id="jq8Btn">Check</button>
+    <div class="jqBox active" id="jq8Box">
+      hasClass() checks if an element contains a class.
+    </div>
+    <p class="jQpp" id="box8"></p>
+  </div>
+
+  <!-- jq11 -->
+  <div class="jqCard jq11">
+    <h4>jq11// hide()</h4>
+    <pre class="jqCode">$("#jq11Box").hide();</pre>
+    <button class="jqBtn" id="jq11Btn">Run</button>
+    <div class="jqBox" id="jq11Box">
+      hide() makes an element invisible instantly.
+    </div>
+  </div>
+
+  <!-- jq12 -->
+  <div class="jqCard jq12">
+    <h4>jq12// show()</h4>
+    <pre class="jqCode">$("#jq12Box").show();</pre>
+    <button class="jqBtn" id="jq12Btn">Run</button>
+    <div class="jqBox" style="display: none" id="jq12Box">
+      show() makes a hidden element visible instantly.
+    </div>
+  </div>
+
+  <!-- jq13 -->
+  <div class="jqCard jq13">
+    <h4>jq13// fadeIn()</h4>
+    <pre class="jqCode">$("#jq13Box").fadeIn();</pre>
+    <button class="jqBtn" id="jq13Btn">Run</button>
+    <div class="jqBox" style="display: none" id="jq13Box">
+      fadeIn() shows an element with a fading effect by increasing its opacity.
+    </div>
+  </div>
+
+  <!-- jq14 -->
+  <div class="jqCard jq14">
+    <h4>jq14// fadeOut()</h4>
+    <pre class="jqCode">$("#jq14Box").fadeOut();</pre>
+    <button class="jqBtn" id="jq14Btn">Run</button>
+    <div class="jqBox" id="jq14Box">
+      fadeOut() hides an element with a fading effect by reducing its opacity.
+    </div>
+  </div>
+
+  <!-- jq15 -->
+  <div class="jqCard jq15">
+    <h4>jq15// fadeTo()</h4>
+    <pre class="jqCode">$("#jq15Box").fadeTo("slow",0.3);</pre>
+    <button class="jqBtn" id="jq15Btn">Run</button>
+    <div class="jqBox" id="jq15Box">
+      fadeTo() changes an element’s opacity to a specific value gradually.
+    </div>
+  </div>
+
+  <!-- jq16 -->
+  <div class="jqCard jq16">
+    <h4>jq16// append()</h4>
+    <pre class="jqCode">
+$("#jq16List").append("&lt;li&gt;Item&lt;/li&gt;");</pre
+    >
+    <button class="jqBtn" id="jq16Btn">Run</button>
+    <ul id="jq16List">
+      <li>append() adds content to the end of an element.</li>
+    </ul>
+  </div>
+
+  <!-- jq17 -->
+  <div class="jqCard jq17">
+    <h4>jq17// prepend()</h4>
+    <pre class="jqCode">
+$("#jq17List").prepend("&lt;li&gt;Item&lt;/li&gt;");</pre
+    >
+    <button class="jqBtn" id="jq17Btn">Run</button>
+    <ul id="jq17List">
+      <li>prepend() adds content to the start of an element.</li>
+    </ul>
+  </div>
+
+  <!-- jq18 -->
+  <div class="jqCard jq18">
+    <h4>jq18// before()</h4>
+    <pre class="jqCode">$("#jq18Box").before("&lt;p&gt;Before&lt;/p&gt;");</pre>
+    <button class="jqBtn" id="jq18Btn">Run</button>
+    <div class="jqBox" id="jq18Box">
+      before() adds content just before an element.
+    </div>
+  </div>
+
+  <!-- jq19 -->
+  <div class="jqCard jq19">
+    <h4>jq19// after()</h4>
+    <pre class="jqCode">$("#jq19Box").after("&lt;p&gt;After&lt;/p&gt;");</pre>
+    <button class="jqBtn" id="jq19Btn">Run</button>
+    <div class="jqBox" id="jq19Box">
+      after() adds content just after an element.
+    </div>
+  </div>
+
+  <!-- jq20 -->
+  <div class="jqCard jq20">
+    <h4>jq20// animate()</h4>
+    <pre class="jqCode">$("#jq20Box").animate({left:200},1000);</pre>
+    <button class="jqBtn" id="jq20Btn">Run</button>
+    <div class="jqBox jqMove" id="jq20Box">
+      animate() performs custom animations on CSS properties of selected
+      elements over a specified duration.
+    </div>
+  </div>
+  <!-- jq21 -->
+  <div class="jqCard jq21">
+    <h4>jq21// animate()</h4>
+    <pre>
+$("#btn21").on("click", function () {
+    $("#box21").animate({ left: "200px" }, 1000);
+  });</pre
+    >
+    <div class="jqBox21 jqMove" id="box21">Move</div>
+    <button class="jqBtn" id="btn21">Run</button>
+  </div>
+  <!-- jq22 -->
+  <div class="jqCard jq21">
+    <h4>jq21// animate()</h4>
+    <pre>
+  $("#btn22").on("click", function () {
+    $("#box22").animate(
+      {
+        width: "200px",
+        height: "200px",
+      },
+      800,
+    );
+  });</pre
+    >
+    <div class="jqBox21 jqMove" id="box22">Move</div>
+    <button class="jqBtn" id="btn22">Run</button>
+  </div>
+  <!-- jq23 -->
+  <div class="jqCard jq21">
+    <h4>jq23// animate()</h4>
+    <pre>
+  $("#btn23").on("click", function () {
+    $("#box23")
+      .animate({ left: "150px" }, 600)
+      .animate({ bottom: "100px" }, 600)
+      .animate({ opacity: 0.5 }, 600);
+  });</pre
+    >
+    <div class="jqBox21 jqMove" id="box23">Move</div>
+    <button class="jqBtn" id="btn23">Run</button>
+  </div>
+  <!-- jq24 -->
+  <div class="jqCard jq21">
+    <h4>jq24// animate()</h4>
+    <pre>
+ $("#btn24").on("click", function () {
+    var pos = $("#box24").offset();
+    alert("Top: " + pos.top + " Left: " + pos.left);
+  });</pre
+    >
+    <div class="jqBox21 jqMove" id="box24">get position</div>
+    <button class="jqBtn" id="btn24">Run</button>
+  </div>
+  <!-- jq25 -->
+  <div class="jqCard jq21">
+    <h4>jq25// animate()</h4>
+    <pre>
+  $("#btn25").on("click", function () {
+    $("#box25").offset({
+      top: 4000,
+      left: 200,
+    });
+  });</pre
+    >
+    <div class="jqBox21 jqMove" id="box25">update position</div>
+    <button class="jqBtn" id="btn25">Run</button>
+  </div>
+</section>

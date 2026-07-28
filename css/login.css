@@ -1,0 +1,164 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(45deg, #5a1912, #fdfdfd, #be0202, #810000);
+  background-size: 400% 400%;
+  animation: colorBody 10s ease infinite;
+}
+
+@keyframes colorBody {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+table {
+  border-collapse: collapse;
+  width: 80%;
+  font-weight: 700;
+  text-transform: capitalize;
+  box-shadow: 0 1px 1px 1px rgb(255, 255, 255);
+  background-color: white;
+  animation: tableTrans 3s ease;
+}
+
+@keyframes tableTrans {
+  from {
+    opacity: 0;
+    transform: translateY(80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+td {
+  padding: 8px;
+}
+tr {
+  border: 1px solid rgb(255, 0, 0);
+  font-style: italic;
+}
+
+.head td {
+  background-color: red;
+  color: white;
+}
+
+#Title {
+  text-align: center;
+}
+
+.title {
+  display: inline-block;
+  animation: title 1.2s ease-in-out infinite;
+}
+.title:nth-child(1) {
+  animation-delay: 0s;
+}
+.title:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.title:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.title:nth-child(4) {
+  animation-delay: 0.3s;
+}
+.title:nth-child(5) {
+  animation-delay: 0.4s;
+}
+
+@keyframes title {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.foot td {
+  background-color: red;
+  color: white;
+  text-align: center;
+  font-style: italic;
+}
+
+input {
+  border: 1px solid red;
+  border-radius: 3px;
+}
+
+table .btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 90%;
+  text-align: center;
+  transition: 1s;
+}
+
+table .btn:hover {
+  transform: scale(1.07);
+  background-color: rgb(247, 137, 137);
+  color: rgb(0, 0, 0);
+}
+
+.linkBtn {
+  background: transparent;
+  border: 2px solid red;
+  color: red;
+  padding: 10px;
+  font-weight: 800;
+  cursor: pointer;
+  width: 90%;
+  transition: 0.4s;
+}
+
+.linkBtn:hover {
+  transform: scale(1.05);
+  background: red;
+  color: white;
+}
+
+.msg {
+  font-style: normal;
+  font-weight: 800;
+  padding: 10px;
+  color: red;
+}
+
+@media (max-width: 768px) {
+  table {
+    width: 100%;
+  }
+  table td {
+    display: block;
+    width: 90%;
+    padding: 6px 8px;
+  }
+  table input {
+    width: 100%;
+    padding: 3px;
+  }
+  td[rowspan="5"] {
+    display: none;
+  }
+}
